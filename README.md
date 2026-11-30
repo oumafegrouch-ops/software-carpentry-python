@@ -3,33 +3,42 @@
 **Participant:** Oumayma Fegrouch  
 **Institution:** University of Twente  
 **Workshop:** Software Carpentry – November 2026  
-**Session:** Day 3 – Programming with Python, Part I
+**Session:** Day 3 – Programming with Python, Part I  
+**Self-study date:** 30 November 2026
 
 ## Objective
 
 This repository documents my self-study of the Python programming session that I missed during the Software Carpentry Workshop.
 
-## Learning topics
+## Completed lessons
 
-- Python variables and data types
-- Python libraries
-- Data analysis
-- Data visualization
-- For loops
+- [x] Python variables and data types
+- [x] Python libraries
+- [x] Data analysis with Pandas
+- [x] Data visualization with Matplotlib
+- [x] For loops and automation
 
-## Learning approach
+## Notebook
 
-I will use Jupyter Notebook to practice Python, execute code, explore examples, and document my learning takeaways throughout the different lessons.
+[Open the Python self-study notebook](day3_python.ipynb)
 
-## Learning resources
+The notebook includes practical exercises, executed Python code, visualizations and learning takeaways.
 
-- Software Carpentry: Plotting and Programming in Python
+## Application to urban planning
+
+I explored Python through examples related to urban planning, including population density, green space distribution and neighbourhood comparisons.
+
+All urban data used in this notebook are fictional and intended for educational purposes.
+
+## Learning resources and support
+
+- [Software Carpentry – Plotting and Programming in Python](https://swcarpentry.github.io/python-novice-gapminder/)
 - Jupyter Notebook
+- AI-assisted explanations, exercises and debugging support
 
-## Progress
+## Final status
 
-- [ ] Python fundamentals
-- [ ] Python libraries
+Self-study completed on 30 November 2026.
 - [ ] Data analysis
 - [ ] Data visualization
 - [ ] For loops
